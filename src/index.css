@@ -1,0 +1,86 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --canvas: #FAF9F6;
+    --surface: #FFFFFF;
+    --surface-subtle: #F2EFE9;
+    --border-hairline: #E2DDD3;
+    --ink: #1A1D21;
+    --ink-muted: #575E68;
+    --accent: #1E3A5F;
+    --accent-hover: #162C49;
+    --accent-soft: #EBF0F5;
+  }
+
+  .dark {
+    --canvas: #121519;
+    --surface: #1A1E24;
+    --surface-subtle: #22272F;
+    --border-hairline: #2F3640;
+    --ink: #F2F0EC;
+    --ink-muted: #A6ACB5;
+    --accent: #6E9BD1;
+    --accent-hover: #89B1E0;
+    --accent-soft: #1E2C3E;
+  }
+
+  html {
+    font-family: "Heebo", system-ui, -apple-system, sans-serif;
+    background-color: var(--canvas);
+    color: var(--ink);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--canvas);
+    color: var(--ink);
+    overflow-x: hidden;
+  }
+}
+
+.font-serif-he {
+  font-family: "Frank Ruhl Libre", Georgia, serif;
+}
+
+.font-sans-he {
+  font-family: "Heebo", system-ui, -apple-system, sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* 3D Flashcard flip helpers */
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

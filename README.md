@@ -1,11 +1,42 @@
-<div align="center">
+# עיוני תנ״ך — סיכום לבגרות שאלון 2575 (דברים וירמיהו)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+אתר לימוד וסיכום אינטראקטיבי לבגרות בתנ״ך (**שאלון 2575**), המבוסס על קובצי הלימוד שהועלו:
+- **חומש דברים:** יחידת הפתיחה (ערבות מואב ועשרת הדברות), פרשת שמע, והיה אם שמוע (פרקים ו׳, ח׳ וי״א), ויחידת דיני מלחמה (כולל מלחמת עמלק).
+- **ספר ירמיהו:** פרק א׳, השוואה בין פרק ז׳ וכ״ו, פרק כ״ז, פרק כ״ח, פרק ל״א, פרק ל״ב ופרק ל״ו.
 
-  <h1>Built with AI Studio</h2>
+## מה כולל האתר?
+- סיכומים מובנים עם עיקרי הפרק למבחן, מילות מפתח ופרשנים מרכזיים.
+- טבלאות השוואה מלאות ומרוכזות במקום אחד.
+- כרטיסיות זיכרון אינטראקטיביות (כולל קיצורי מקלדת וסימון כרטיסיות שנזכרו).
+- בוחן תרגול רב-ברירה מנומק עם אפשרות לתרגל מחדש את השאלות שטעיתם בהן.
+- חיפוש מהיר לפי פרק, פרשן או מושג.
+- מצב קריאה בהיר וכהה.
+- שמירת התקדמות אוטומטית בדפדפן (`localStorage`).
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## פריסה ל-GitHub Pages
+הפרויקט כבר מוגדר עם `base: './'` בקובץ `vite.config.ts` ועם תהליך אוטומטי בקובץ `.github/workflows/deploy.yml`.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+1. העלו את כל קובצי הפרויקט ל-Repository חדש ב-GitHub (ענף `main`).
+2. היכנסו ל-**Settings → Pages** במאגר.
+3. תחת **Build and deployment → Source**, בחרו **GitHub Actions**.
+4. בכל דחיפה (Push) ל-`main` האתר ייבנה ויפורסם אוטומטית לכתובת GitHub Pages שלכם.
 
-</div>
+## פריסה ל-Render (Static Site)
+הפרויקט כולל גם קובץ `render.yaml` מוכן.
+
+1. היכנסו ל-Render ולחצו **New → Blueprint** (או **New → Static Site**).
+2. חברו את המאגר ב-GitHub.
+3. אם בחרתם Static Site ידני, הגדירו:
+   - **Build Command:** `npm install && npm run build`
+   - **Publish Directory:** `dist`
+4. לחצו **Deploy** והאתר יעלה אוטומטית.
+
+## הרצה מקומית
+```bash
+npm install
+npm run dev
+```
+לבניית גרסת ייצור:
+```bash
+npm run build
+```
